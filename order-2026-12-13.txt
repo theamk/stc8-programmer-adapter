@@ -1,0 +1,24 @@
+Order: Lead-free HASL, black, 5x
+
+Total Price: $31.19
+
+Charge Details
+PCB Price	$5.10
+Via Covering:	$0.00
+Special Offer:	$4.00
+Surface Finish:	$1.10
+
+Economic PCBA Price	$26.09
+Setup Fee:	$8.24
+Stencil:	$1.55
+Panel:		$0.00
+Large Size:	$0.00
+Components(14 items):		$5.54
+Extended components fee:	$9.27
+SMT Assembly			$0.58
+Nitrogen reflow soldering:	$0.91
+
+----
+
+With overhead (pro-rated shipping, taxes, tariffs): $49.81
+Unit price with overhead: $9.96/ea
