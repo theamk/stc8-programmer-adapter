@@ -213,7 +213,8 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.635
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -691,7 +692,7 @@
         "uuid": "77d3797c-0354-4725-a727-ba80699418f0"
       }
     ],
-    "used_designators": "",
+    "used_designators": "S1,SW1",
     "variants": []
   },
   "sheets": [

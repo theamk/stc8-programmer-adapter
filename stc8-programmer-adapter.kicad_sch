@@ -1993,7 +1993,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_Push_DPDT"
+		(symbol "Switch:SW_SPDT"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -2004,7 +2004,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "SW"
-				(at 0 10.16 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2013,8 +2013,8 @@
 					)
 				)
 			)
-			(property "Value" "SW_Push_DPDT"
-				(at 0 -10.16 0)
+			(property "Value" "SW_SPDT"
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2024,7 +2024,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at 0 5.08 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2035,7 +2035,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 5.08 0)
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2045,7 +2045,7 @@
 					)
 				)
 			)
-			(property "Description" "Momentary Switch, dual pole double throw"
+			(property "Description" "Switch, single pole double throw"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2056,7 +2056,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "switch dual-pole double-throw spdt ON-ON"
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2067,10 +2067,10 @@
 					)
 				)
 			)
-			(symbol "SW_Push_DPDT_0_0"
+			(symbol "SW_SPDT_0_1"
 				(circle
-					(center -2.032 5.08)
-					(radius 0.508)
+					(center -2.032 0)
+					(radius 0.4572)
 					(stroke
 						(width 0)
 						(type default)
@@ -2079,9 +2079,10 @@
 						(type none)
 					)
 				)
-				(circle
-					(center -2.032 -5.08)
-					(radius 0.508)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
 					(stroke
 						(width 0)
 						(type default)
@@ -2092,115 +2093,7 @@
 				)
 				(circle
 					(center 2.032 2.54)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 -7.62)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_Push_DPDT_0_1"
-				(polyline
-					(pts
-						(xy -1.524 5.334) (xy 2.3368 7.0612)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -4.826) (xy 2.3368 -3.0988)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 7.874) (xy 0 6.096)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 3.556) (xy 0 4.572)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.016) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.286) (xy 0 -4.064)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 7.62)
-					(radius 0.508)
+					(radius 0.4572)
 					(stroke
 						(width 0)
 						(type default)
@@ -2211,7 +2104,7 @@
 				)
 				(circle
 					(center 2.032 -2.54)
-					(radius 0.508)
+					(radius 0.4572)
 					(stroke
 						(width 0)
 						(type default)
@@ -2221,10 +2114,10 @@
 					)
 				)
 			)
-			(symbol "SW_Push_DPDT_1_1"
+			(symbol "SW_SPDT_1_1"
 				(rectangle
-					(start -3.175 8.89)
-					(end 3.175 -8.89)
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
 					(stroke
 						(width 0)
 						(type default)
@@ -2234,7 +2127,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 7.62 180)
+					(at 5.08 2.54 180)
 					(length 2.54)
 					(name "A"
 						(effects
@@ -2252,7 +2145,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 5.08 0)
+					(at -5.08 0 0)
 					(length 2.54)
 					(name "B"
 						(effects
@@ -2270,7 +2163,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 2.54 180)
+					(at 5.08 -2.54 180)
 					(length 2.54)
 					(name "C"
 						(effects
@@ -2280,60 +2173,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -7.62 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3477,12 +3316,6 @@
 		(uuid "0917a292-2aeb-4939-a9ef-f20f51a7af0d")
 	)
 	(junction
-		(at 156.21 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0d5c5bb7-bc77-461b-872c-90506217caa0")
-	)
-	(junction
 		(at 83.82 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3583,12 +3416,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "797aa1f0-de8b-4dd0-a323-5d471b7d74a6")
-	)
-	(junction
-		(at 142.24 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f244681-dfc0-4b31-8be8-ba3eb2e71f59")
 	)
 	(junction
 		(at 198.12 55.88)
@@ -3773,16 +3600,6 @@
 			(type default)
 		)
 		(uuid "199e38d6-4a4d-4ccd-af45-a569d6910acb")
-	)
-	(wire
-		(pts
-			(xy 152.4 95.25) (xy 156.21 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19f11f8a-d8ce-4e44-a166-cfe0bf74a8e9")
 	)
 	(wire
 		(pts
@@ -4286,16 +4103,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 102.87) (xy 142.24 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab4c908c-1217-455e-b970-209be26de001")
-	)
-	(wire
-		(pts
 			(xy 176.53 107.95) (xy 176.53 120.65)
 		)
 		(stroke
@@ -4413,16 +4220,6 @@
 			(type default)
 		)
 		(uuid "be12e7cd-e864-4db8-aafc-20fb58667c97")
-	)
-	(wire
-		(pts
-			(xy 142.24 97.79) (xy 142.24 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c07073f3-888e-4064-b631-8b815b9448fb")
 	)
 	(wire
 		(pts
@@ -4633,16 +4430,6 @@
 			(type default)
 		)
 		(uuid "f4d419f2-61be-429d-b797-3be9655a3020")
-	)
-	(wire
-		(pts
-			(xy 156.21 95.25) (xy 156.21 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbb4befa-3b03-489c-8816-aec92b650998")
 	)
 	(wire
 		(pts
@@ -6202,98 +5989,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push_DPDT")
-		(at 147.32 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "31b17a24-5f14-44b5-9546-3b2e42551b58")
-		(property "Reference" "SW1"
-			(at 147.32 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "POWER"
-			(at 147.32 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_THT:SW_NKK_GW12LJP"
-			(at 147.32 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Momentary Switch, dual pole double throw"
-			(at 147.32 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c2444226-656c-46bd-a430-4b341286f43f")
-		)
-		(pin "2"
-			(uuid "f281adcf-2596-4072-9b1e-c51d4fdf9b2b")
-		)
-		(pin "3"
-			(uuid "8060b14e-011d-4af6-a1a6-da91082d5e68")
-		)
-		(pin "4"
-			(uuid "79288aca-d121-47e6-b573-18253b71e6e2")
-		)
-		(pin "6"
-			(uuid "66e2be41-5e53-459b-98cc-8ebdbfae4257")
-		)
-		(pin "5"
-			(uuid "f5d831ae-2ecf-44c4-8e20-fedb6b9a6566")
-		)
-		(instances
-			(project "stc8-programmer-adapter"
-				(path "/77d3797c-0354-4725-a727-ba80699418f0"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 134.62 45.72 0)
 		(unit 1)
@@ -6713,6 +6408,89 @@
 			(project "stc8-programmer-adapter"
 				(path "/77d3797c-0354-4725-a727-ba80699418f0"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 147.32 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "45938252-8744-4b83-a794-5f049d823de4")
+		(property "Reference" "SW1"
+			(at 147.32 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "POWER"
+			(at 147.32 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "switch-model:SS12D10L5"
+			(at 147.32 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 147.32 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "94d4a59d-e2a7-405a-a9b7-b02ec44da0d2")
+		)
+		(pin "1"
+			(uuid "807835ac-56e3-4c0d-bc82-0d6498c3cebf")
+		)
+		(pin "3"
+			(uuid "4da2ba86-deb6-4dae-9f93-c594dcdb7ba0")
+		)
+		(instances
+			(project "stc8-programmer-adapter"
+				(path "/77d3797c-0354-4725-a727-ba80699418f0"
+					(reference "SW1")
 					(unit 1)
 				)
 			)

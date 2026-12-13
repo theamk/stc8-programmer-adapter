@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
-%TF.CreationDate,2026-12-13T14:25:02-05:00*%
+%TF.CreationDate,2026-12-13T17:31:23-05:00*%
 %TF.ProjectId,stc8-programmer-adapter,73746338-2d70-4726-9f67-72616d6d6572,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Paste,Top*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-13 14:25:02*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-13 17:31:23*
 %MOMM*%
 %LPD*%
 G01*
@@ -161,10 +161,10 @@ D13*
 X137681000Y-134539500D03*
 X137681000Y-137489500D03*
 %TD*%
-D16*
+D14*
 %TO.C,R1*%
-X121889000Y-126000000D03*
-X123714000Y-126000000D03*
+X118237000Y-124690500D03*
+X118237000Y-126515500D03*
 %TD*%
 D19*
 %TO.C,R9*%
