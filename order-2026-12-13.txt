@@ -22,3 +22,24 @@ Nitrogen reflow soldering:	$0.91
 
 With overhead (pro-rated shipping, taxes, tariffs): $49.81
 Unit price with overhead: $9.96/ea
+
+----
+
+V1 testing notes:
+
+Need more space for CP2102 board. See README.md.
+- One I had (and PCB was degined for) was bought on 2025-11-25, blue, size 15.6x20.7mm
+   - "CP2102 MICRO USB/TYPE-C USB to UART TTL Module 6Pin Serial Converter UART STC Replace FT232"
+- When I bought more on 2026-12-16, they were purple, 15.9x24.4mm
+   - "MCU2012 CP2102 MICRO USB to UART TTL Module 6Pin Serial Converter UART STC Replace FT232"
+      - Type: CP2102 TYPE-C 1PCS
+   - "CJMCU CP2102 Type-C MICRO USB To UART TTL Module 6Pin Serial Converter UART STC Replace FT232" 
+      - Type "Blue board"
+      - Note: I've actuially got purple board, maybe if they sent the right board it'd work?
+
+
+Ideas for next revision:
+- Dual footprint for two serial board lengths
+- GND test point
+- Mark LED insertion polarity on the back
+   
