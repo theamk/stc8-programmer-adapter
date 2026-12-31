@@ -1,11 +1,14 @@
 // enclosure for "stc8-programmer-adapter" PCB
 
 // origin is on the top-left corner, top side of bottom wall
-
 INNER_X = 73 + 0.5;    // PCB is 72.77mm
 INNER_Y = 24.1 + 0.5;  // PCB is 24.13mm
 INNER_Z = 5;    // bottom of PCB to bottom of box - shallow, we only have pins there
 EXTERNAL_Z = 5; // extra height above PCB level, includes PCB thickness
+
+// If you got the wrong USB board, it will stick out at the back
+// Set this to non-zero value to add more space here (4mm is a good value)
+EXTRA_XNEG = 0;
 
 // Width of slot on Y axis (that's USB port on one side, output pins on other)
 Y_SLOT_W = 12;
@@ -22,11 +25,12 @@ WALL = 2;
 // main body
 difference() {
     // main body. 
-    translate([-WALL, -WALL, -WALL])
-    cube([INNER_X + 2 * WALL, INNER_Y + 2 * WALL, INNER_Z + EXTERNAL_Z + WALL]);
+    translate([-WALL - EXTRA_XNEG, -WALL, -WALL])
+    cube([INNER_X + EXTRA_XNEG + 2 * WALL, INNER_Y + 2 * WALL, INNER_Z + EXTERNAL_Z + WALL]);
     
     // inner space
-    cube([INNER_X, INNER_Y, INNER_Z + EXTERNAL_Z + 10]);
+    translate([-EXTRA_XNEG, 0, 0])
+        cube([INNER_X + EXTRA_XNEG, INNER_Y, INNER_Z + EXTERNAL_Z + 10]);
 
     // y slot, PCB side
     translate([-10, (INNER_Y - Y_SLOT_W)/2, INNER_Z - 5])
@@ -54,11 +58,11 @@ for (oy=[0, 1])
 
 // one the USB side, make a slot, so there is no need for screw
 for (oy=[0, 1])
-    translate([0, oy * INNER_Y, 0])
+    translate([-EXTRA_XNEG, oy * INNER_Y, 0])
     scale([1, oy ? -1 : 1, 1]) {
-    cube([WALL + MNTSLOT_XY, WALL + MNTSLOT_XY, INNER_Z]);
+    cube([WALL + MNTSLOT_XY + EXTRA_XNEG, WALL + MNTSLOT_XY, INNER_Z]);
     translate([0, 0, INNER_Z + MNTSLOT_Z])
-        cube([WALL+ MNTSLOT_XY, WALL + MNTSLOT_XY, EXTERNAL_Z - MNTSLOT_Z]);
+        cube([WALL+ MNTSLOT_XY + EXTRA_XNEG, WALL + MNTSLOT_XY, EXTERNAL_Z - MNTSLOT_Z]);
 }
 
     
